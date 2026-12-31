@@ -10,7 +10,7 @@ Double-click `index.html`, or open it in any modern browser. No server or instal
 
 ## How to use
 
-- **Library menu**: select whole books, single lessons, or just the supplementary words for a lesson. A check mark means included, a cross means hidden, and a dash means partly selected. Use **Select all**, **Clear**, and **Expand all / Collapse all** for quick changes.
+- **Filters (book and lesson menu)**: select whole books, single lessons, or just the supplementary words for a lesson. A check mark means included, a cross means hidden, and a dash means partly selected. Use **Select all**, **Clear**, and **Expand all / Collapse all** for quick changes. On small screens, open the menu with **Filters**; close it with **Close**, the **Show N cards** button, tapping outside, or `Esc`.
 - **Search**: find cards by Chinese character, pinyin (with or without tones and spaces) or English meaning.
 - **Study / Self-test**: Study shows everything at once. Self-test hides pinyin, meaning and example until you tap a card; **Hide all** hides every revealed answer again.
 - **Shuffle**: randomize the order of the visible cards while keeping your current selection and search.

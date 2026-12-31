@@ -35,6 +35,8 @@
   const sidebarBackdrop = $("sidebar-backdrop");
   const openLibraryBtn = $("open-library");
   const sidebarCloseBtn = $("sidebar-close");
+  const sidebarDoneBtn = $("sidebar-done");
+  const sidebarDoneCount = $("sidebar-done-count");
 
   const studyOpenBtn = $("study-mode");
   const overlay = $("study-overlay");
@@ -315,6 +317,7 @@
   });
   sidebarCloseBtn.addEventListener("click", closeSidebar);
   sidebarBackdrop.addEventListener("click", closeSidebar);
+  if (sidebarDoneBtn) sidebarDoneBtn.addEventListener("click", closeSidebar);
 
   /* ---------- Search, visible list ---------- */
   function matchesQuery(card, q) {
@@ -382,6 +385,7 @@
     });
     const visible = currentVisible.length;
     visibleCountEl.textContent = visible.toLocaleString("en-US");
+    if (sidebarDoneCount) sidebarDoneCount.textContent = visible.toLocaleString("en-US");
     scopeTotalEl.textContent = ` of ${selectedCardCount.toLocaleString("en-US")}`;
     cardsWordEl.textContent = visible === 1 ? "card" : "cards";
     const q = searchInput.value.trim();
