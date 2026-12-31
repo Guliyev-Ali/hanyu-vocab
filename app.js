@@ -881,4 +881,6 @@
   updateFilterStates();
   updateResults(true);
   syncControls();
+  document.documentElement.classList.remove("is-loading");
+  cardsEl.removeAttribute("aria-busy");
 })();

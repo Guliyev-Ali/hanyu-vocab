@@ -27,8 +27,7 @@ Double-click `index.html`, or open it in any modern browser. No server or instal
 
 ## Files
 
-- `index.html` — page structure
-- `styles.css` — warm rice-paper / ink-jade theme and responsive layout
+- `index.html` — page structure and inlined styles (inlined so the first paint does not wait for a separate CSS request)
 - `data.js` — generated vocabulary data (books, lessons, cards, sentences)
 - `app.js` — filters, search, self-test mode, shuffle, one-by-one viewer, speech and accessibility
 - `LICENSE` — MIT license
