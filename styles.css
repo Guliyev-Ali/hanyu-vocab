@@ -298,6 +298,7 @@ svg {
   background: rgba(255, 252, 245, 0.9);
   box-shadow: var(--shadow-sm);
   overflow: hidden;
+  overflow: clip;
 }
 
 .sidebar-head {
@@ -505,6 +506,7 @@ svg {
 }
 
 .book-toggle {
+  position: relative;
   flex: none;
   margin: 0;
 }
